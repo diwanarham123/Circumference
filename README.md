@@ -1,1 +1,1 @@
-Circumfernce
+Circumference
